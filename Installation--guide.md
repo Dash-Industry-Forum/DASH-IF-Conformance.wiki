@@ -31,7 +31,7 @@ sudo update-alternatives --set javac /usr/lib/jvm/java-8-openjdk-amd64/bin/javac
 The default root folder is “/var/www/html/”. Go to the root folder, copy or move the web
 contents to this directory or make a softlink of the projects:
 
-`ln -s /home/dsi/Conformance\ Software/DASH-IF-Conformance /var/www/html/DASH-IF-Conformance`
+`ln -s /home/dsi/Conformance-Software/DASH-IF-Conformance /var/www/html/DASH-IF-Conformance`
 
 Add your username to the group "www-data"
 
@@ -136,4 +136,4 @@ sudo update-alternatives --set javac /usr/lib/jvm/java-8-openjdk-amd64/bin/javac
 
 
 ### Needing a file to validate and intermediate file
-* No solution yet, related to PHP version?
+* The path to your conformance frontend probably contains one or more whitespaces. That leads to problems in `MPDValidation.php`, specifically with the function `chdir`. For instance the path `/home/dsi/Conformance\ Software/DASH-IF-Conformance` does **not** work. Use `/home/dsi/Conformance-Software/DASH-IF-Conformance` instead.
