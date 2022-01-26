@@ -1,7 +1,6 @@
-This version of the guide is still in Draft status. 
-## Requirements
+The DASH-IF Conformance tools can be installed [directly](https://github.com/Dash-Industry-Forum/DASH-IF-Conformance/wiki/Installation--guide/_edit#native-installation-on-ubuntu-20043) on an Ubuntu system or using a [Docker Container](https://github.com/Dash-Industry-Forum/DASH-IF-Conformance/wiki/Installation--guide/_edit#docker-installation). 
 
-## Installation on Ubuntu 20.04.3
+## Native installation on Ubuntu 20.04.3
 
 ### Install PHP
 `sudo apt-get install php php-dev php-xml php-curl php-xdebug libapache2-mod-php`
@@ -106,7 +105,7 @@ Omitted for now: `sudo apt-get install libstdc++6:i386`
 ### Clone the conformance software
 `git clone --recurse-submodules https://github.com/Dash-Industry-Forum/DASH-IF-Conformance`
 
-
+## Docker Installation
 
 
 ## Troubleshooting
