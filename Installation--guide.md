@@ -107,8 +107,16 @@ Omitted for now: `sudo apt-get install libstdc++6:i386`
 
 ## Docker Installation
 
-Use `./build.sh` to locally build your docker image with all dependencies.
+### Install Docker 
 
+Navigate to [https://docs.docker.com/get-docker/](https://docs.docker.com/get-docker/) and download and install Docker
+
+### Build the docker image
+
+1. Navigate to the root folder of the DASH-IF-Conformance project
+2. Use `./build.sh` to locally build your docker image with all dependencies. 
+
+### Run the docker container
 Create and run container from repository root directory, e.g.: `docker run -d --name dc-tester -p 80:80 -v pwd:/var/www/html dash-if-conformance`.
 
 ## Troubleshooting
