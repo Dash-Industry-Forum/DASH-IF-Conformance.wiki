@@ -1,4 +1,4 @@
-The DASH-IF Conformance tools can be installed [directly](https://github.com/Dash-Industry-Forum/DASH-IF-Conformance/wiki/Installation--guide/_edit#native-installation-on-ubuntu-20043) on an Ubuntu system or using a [Docker Container](https://github.com/Dash-Industry-Forum/DASH-IF-Conformance/wiki/Installation--guide/_edit#docker-installation). 
+The DASH-IF Conformance tools can be installed [directly](https://github.com/Dash-Industry-Forum/DASH-IF-Conformance/wiki/Installation--guide/#native-installation-on-ubuntu-20043) on an Ubuntu system or using a [Docker Container](https://github.com/Dash-Industry-Forum/DASH-IF-Conformance/wiki/Installation--guide/#docker-installation). 
 
 ## Native installation on Ubuntu 20.04.3
 
