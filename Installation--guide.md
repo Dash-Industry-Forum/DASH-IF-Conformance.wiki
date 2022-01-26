@@ -119,6 +119,11 @@ Navigate to [https://docs.docker.com/get-docker/](https://docs.docker.com/get-do
 ### Run the docker container
 Create and run container from repository root directory, e.g.: `docker run -d --name dc-tester -p 80:80 -v pwd:/var/www/html dash-if-conformance`.
 
+* `-d` : Detach mode: containers started in detached mode exit when the root process used to run the container exit
+* `--name dc-tester` : Identifier of the container set to "dc-tester"
+* `-p 80:80` : Public container port 80 at host port 80
+* `v pwd:/var/www/html`: Mount the volume "/var/www/html"
+
 ## Troubleshooting
 
 ### progress.xml not found
