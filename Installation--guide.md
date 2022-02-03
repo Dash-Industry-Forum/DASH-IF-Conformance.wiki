@@ -95,7 +95,11 @@ pip2 install matplotlib
 ```
 
 ### Install Stdc++
-Omitted for now: `sudo apt-get install libstdc++6:i386`
+Omit for now: `sudo apt install libstdc++6:i386`
+
+## Use installation
+
+Navigate to http://localhost/Conformance-Frontend/
 
 # Installation by Docker image
 
@@ -115,6 +119,10 @@ Create and run container, e.g.: `docker run -d --name dc-tester -p 80:80 dash-if
 In order to have code changes on the local host reflect into the container, use a volume mount to make the code available in the container. This way it is not needed to rebuild a new docker image everytime you would change code.
 
 From you repository root run e.g.: ``docker run -d --name dc-tester -p 80:80 -v `pwd`:/var/www/html dash-if-conformance``.
+
+## Use Docker installation
+
+Navigate to http://localhost/Conformance-Frontend/
 
 # Troubleshooting
 
