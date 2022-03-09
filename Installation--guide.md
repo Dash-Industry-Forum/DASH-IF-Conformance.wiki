@@ -3,7 +3,7 @@ The DASH-IF Conformance tools can be installed [directly](https://github.com/Das
 # Installation on Ubuntu 20.04
 
 ## Clone repository including required submodules
-`git clone --recurse-submodules https://github.com/Dash-Industry-Forum/DASH-IF-Conformance`
+`git clone https://github.com/Dash-Industry-Forum/DASH-IF-Conformance`
 
 ## Dependencies
 
