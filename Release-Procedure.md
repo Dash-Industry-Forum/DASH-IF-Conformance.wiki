@@ -61,6 +61,7 @@ Navigate to [https://github.com/Dash-Industry-Forum/DASH-IF-Conformance](https:/
 4. Copy/paste the release notes in the textfield
 5. Click on "Publish release"
 
+<img width="1152" alt="Bildschirmfoto 2022-03-22 um 16 52 50" src="https://user-images.githubusercontent.com/2427039/159526160-2be607ec-21dc-42f6-9332-d979211a7f0f.png">
 
 
 #### 4. Announcing the release
