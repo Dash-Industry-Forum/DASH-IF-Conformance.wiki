@@ -34,4 +34,34 @@ Bugfixes
 ````
 
 #### 3. Announcing the release candidate
-tbd, need to agree where we announce this
+tbd, need to agree where we announce this.
+
+## Preparing a new release
+
+#### 1. Merging the changes
+Merge the changes from the RC branch into the main branch:
+
+````
+git checkout main
+git pull origin RC-version_number
+git push
+````
+
+#### 2. CI/CD Automatic deployment
+Once `main` is updated the configured Github actions verifiy the build and automatically deploy the new version on the EC2 instance. Make sure that the whole CI/CD chain is applied successfully by checking the Actions tab of the project.
+
+Once the Github actions completed successfully navigate to [http://conformance.dashif.org/](http://conformance.dashif.org/) and make sure that the site is up and running.
+
+#### 3. Preparing a release on Github
+Navigate to [https://github.com/Dash-Industry-Forum/DASH-IF-Conformance](https://github.com/Dash-Industry-Forum/DASH-IF-Conformance) and click on "Create a new release" on the right side.
+
+1. Create a new tag including the version number, for instance "vX.X.X".  
+2. Choose `main` as the Target branch
+3. Add a release title: "Conformance Software vX.X.X"
+4. Copy/paste the release notes in the textfield
+5. Click on "Publish release"
+
+
+
+#### 4. Announcing the release
+tbd
