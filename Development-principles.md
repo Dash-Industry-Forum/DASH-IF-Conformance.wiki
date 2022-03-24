@@ -63,8 +63,8 @@ Once a feature or a hotfix branch is completed a new pull request against the _d
 5. Click on "Create pull request"
 
 
-## Code linting
-tbd
+## Code quality & linting
+https://psalm.dev/
 ## Unit testing
 PHP Unit
 ## Functional testing
