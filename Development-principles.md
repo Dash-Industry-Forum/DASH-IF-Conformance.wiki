@@ -66,7 +66,7 @@ Once a feature or a hotfix branch is completed a new pull request against the _d
 ## Code linting
 tbd
 ## Unit testing
-tbd
+PHP Unit
 ## Functional testing
 tbd
 ## Github Actions
