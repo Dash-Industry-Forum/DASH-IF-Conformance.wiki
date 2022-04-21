@@ -5,6 +5,10 @@ The DASH-IF Conformance tools can be installed [directly](https://github.com/Das
 ## Clone repository including required submodules
 `git clone https://github.com/Dash-Industry-Forum/DASH-IF-Conformance`
 
+If you want to check out the code version before the major JCCP refactoring use the following command:
+
+`git clone --recurse-submodules --branch master https://github.com/Dash-Industry-Forum/DASH-IF-Conformance`
+
 ## Dependencies
 
 * PHP 7.0 or above
