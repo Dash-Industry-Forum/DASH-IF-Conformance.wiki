@@ -70,4 +70,22 @@ PHP Unit
 ## Functional testing
 tbd
 ## Github Actions
-tbd
+We have several Github actions in place to handle various tasks of our CI/CD chain:
+
+### Automatic deployment
+Once the `development`branch or the `master` branch are updated, a new version of the DASH-IF Conformance Software is automatically deployed on our server. We are using different URLs to map to the different branches of the Conformance Software:
+
+* https://conformance.dashif.org/  
+  * currently hosts the non-refactored version of the Conformance Software. Once we reached a stable version with the new code this URL will reflect the latest stable version released on Github
+* https://beta.conformance.dashif.org/  
+  * new, refactored version of the installation automatically deployed/updated once the `master` branch is updated
+* https://staging.conformance.dashif.org/  
+  * new, refactored version of the installation automatically deployed/updated once the `development` branch is updated
+
+The scripts that trigger the deployment can be found in the `.github/workflows` folder of the project
+
+### Linting
+Changes to the `development` branch are automatically validated in terms of the code quality. The corresponding linting workflow can be found in `.github/workflows`
+
+### API documentation
+Changes to the `development`branch trigger a workflow to update the Doxygen documentation. Internally, the Doxygen workflow pushes the latest changes of the documentation to the `gh-pages` branch of the project. Github uses the files located in this branch as the input for the hosted version of the documentation that can be found at http://dashif.org/DASH-IF-Conformance/.
