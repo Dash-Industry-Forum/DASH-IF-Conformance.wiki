@@ -103,7 +103,7 @@ Omit for now: `sudo apt install libstdc++6:i386`
 
 ## Use installation
 
-Navigate to http://localhost/Conformance-Frontend/
+Navigate to http://localhost/DASH-IF-Conformance/
 
 # Installation by Docker image
 
