@@ -10,7 +10,7 @@ Possible options are:
 * `-h`, `--help` : Print help text
 * `-c`, `--cmaf` : Enable CMAF checking
 * `-w`, `--ctawave`: Enable CTA WAVE checking
-* `-H`, `--hhbtv`: Enable HbbTV Checking
+* `-H`, `--hbtv`: Enable HbbTV Checking
 * `-D`, `--dvb`: Enable DVB checking
 * `-l`, `--lowlatency` : Enable DASH-IF IOP Low Latency checking
 * `-i`, `--iop` : Enable DASH-IF IOP checking
