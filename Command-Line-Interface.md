@@ -1,4 +1,4 @@
-The new version of the DASH-IF Conformance Tools offer a command-line interface that can directly be called via php:
+The new version of the DASH-IF Conformance Tools offer a command-line interface that can directly be called via php. Note that because of relative paths linking to specific dependencies you need to call the command line interface from the `Utils` folder:
 
 ````
 cd Utils
