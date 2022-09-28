@@ -146,4 +146,13 @@ Navigate to http://localhost/Conformance-Frontend/
   * https://stackoverflow.com/questions/43574426/how-to-resolve-java-lang-noclassdeffounderror-javax-xml-bind-jaxbexception
 
 ## Needing a file to validate and intermediate file
+
 * The path to your conformance frontend probably contains one or more whitespaces. That leads to problems in `MPDValidation.php`, specifically with the function `chdir`. For instance the path `/home/dsi/Conformance\ Software/DASH-IF-Conformance` does **not** work. Use `/home/dsi/Conformance-Software/DASH-IF-Conformance` instead.
+
+## cannot build or run docker image on Mac with M1/M2 chip
+
+* if you are running on Mac with M1/M2 chip and face issues with creating the docker image or running the docker container, setting the docker default platform to `linux/amd64` may help:
+
+```
+export DOCKER_DEFAULT_PLATFORM=linux/amd64
+```  
