@@ -2,7 +2,7 @@ The new version of the DASH-IF Conformance Tools offer a command-line interface 
 
 ````
 cd Utils
-php Process_cli.php <url> [options]
+php Process_cli.php [options] <url> 
 ````
 
 Possible options are:
