@@ -14,6 +14,7 @@ Possible options are:
 * `-D`, `--dvb`: Enable DVB checking
 * `-l`, `--lowlatency` : Enable DASH-IF IOP Low Latency checking
 * `-i`, `--iop` : Enable DASH-IF IOP checking
+* `-s`, `--segments` : Enable Segment validation
 
 The results are provided as a JSON output that looks the following:
 
