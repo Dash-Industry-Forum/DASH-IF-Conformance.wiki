@@ -9,6 +9,12 @@ If you want to check out the code version before the major JCCP refactoring use 
 
 `git clone --recurse-submodules --branch master https://github.com/Dash-Industry-Forum/DASH-IF-Conformance`
 
+## Build the ISO Segment Validator
+For segment validation we need to build the `ValidateMP4.exe`.
+
+1. Navigate to `DASH-IF-Conformance/ISOSegmentValidator/public/linux`
+2. Type `make`
+3. The folder `DASH-IF-Conformance/ISOSegmentValidator/public/linux/bin` should now contain `ValidateMP4.exe`
 ## Dependencies
 
 * PHP 7.0 or above
