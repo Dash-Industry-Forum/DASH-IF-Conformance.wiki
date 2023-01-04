@@ -11,12 +11,17 @@ Possible options are:
 * `-c`, `--cmaf` : Enable CMAF checking
 * `-w`, `--ctawave`: Enable CTA WAVE checking
 * `-H`, `--hbtv`: Enable HbbTV Checking
-* `-D`, `--dvb`: Enable DVB checking
+* `-D`, `--dvb`: Enable DVB checking (2018 xsd)
+* `--dvb_2019`: Enable DVB checking (2019 xsd)
 * `-l`, `--lowlatency` : Enable DASH-IF IOP Low Latency checking
 * `-i`, `--iop` : Enable DASH-IF IOP checking
 * `-o`, `--dolby` : Enable Dolby checking
 * `-s`, `--segments` : Enable Segment validation
 * `-C`, `--compact` : Provide compact JSON output
+* `--latest_xsd`: Use the latest xsd files for verification
+* `-S`, `--silent`: Do not output JSON to stdout
+* `A`, `--autodetect`: Automatically detect profiles
+
 
 The results are provided as a JSON output that looks the following:
 
