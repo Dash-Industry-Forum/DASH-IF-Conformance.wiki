@@ -44,8 +44,6 @@ git checkout main
 git checkout -b hotfix/newhotfix
 ````
 
-
-
 ## Pull requests
 Once a feature or a hotfix branch is completed a new pull request against the _development_ (in case of _feature_ branches) or the _main_ branch (in case of _hotfix_ branches) is created:
 
@@ -63,12 +61,6 @@ Once a feature or a hotfix branch is completed a new pull request against the _d
 5. Click on "Create pull request"
 
 
-## Code quality & linting
-https://psalm.dev/
-## Unit testing
-PHP Unit
-## Functional testing
-tbd
 ## Github Actions
 We have several Github actions in place to handle various tasks of our CI/CD chain:
 
