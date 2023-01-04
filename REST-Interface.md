@@ -8,15 +8,19 @@ For instance, to run `https://dash.akamaized.net/dash264/TestCases/1a/netflix/ex
 
 The list of available query parameters/modules corresponds to what is available in the command line interface:
 
-* `--cmaf` : Enable CMAF checking
-* `--ctawave`: Enable CTA WAVE checking
-* `--hbtv`: Enable HbbTV Checking
-* `--dvb`: Enable DVB checking
-* `--lowlatency` : Enable DASH-IF IOP Low Latency checking
-* `--iop` : Enable DASH-IF IOP checking
-* `--dolby` : Enable Dolby checking
-* `--segments` : Enable Segment validation
-* `--compact` : Provide compact JSON output
+* `cmaf=1` : Enable CMAF checking
+* `ctawave=1`: Enable CTA WAVE checking
+* `hbbtv=1`: Enable HbbTV Checking
+* `dvb=1`: Enable DVB checking (2018 xsd)
+* `dvb_2019=1`: Enable DVB checking (2019 xsd)
+* `lowlatency=1` : Enable DASH-IF IOP Low Latency checking
+* `iop=1` : Enable DASH-IF IOP checking
+* `dolby=1` : Enable Dolby checking
+* `segments=1` : Enable Segment validation
+* `compact=1` : Provide compact JSON output
+* `latest_xsd=1`: Use the latest xsd files for verification
+* `silent=1`: Do not output JSON to stdout
+* `autodetect=1`: Automatically detect profiles
 
 The results are provided as a JSON output that looks the following:
 ````json
