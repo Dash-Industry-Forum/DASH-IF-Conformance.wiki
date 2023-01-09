@@ -63,8 +63,10 @@ private function validateSegment()
 {
     include 'impl/validateSegment.php';
 }
+````
 
 Note that typically the included files such a `impl/validateSegment.php` contain no function but code that is directly executed after being included. For instance, the `impl/validateSegment.php` file might look like this:
+
 ````php
 <?php
 
