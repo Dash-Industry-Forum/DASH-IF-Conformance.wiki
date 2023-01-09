@@ -20,7 +20,7 @@ Possible options are:
 * `-C`, `--compact` : Provide compact JSON output
 * `--latest_xsd`: Use the latest xsd files for verification
 * `-S`, `--silent`: Do not output JSON to stdout
-* `A`, `--autodetect`: Automatically detect profiles
+* `-A`, `--autodetect`: Automatically detect profiles
 
 
 The results are provided as a JSON output that looks the following:
