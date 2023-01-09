@@ -86,7 +86,7 @@ $this->validateSegmentOnDemand($xml);
 ````
 
 ## Step 3: Test Assertions
-A test assertion can be defined with the global `$logger` object. The structure is as follows
+A test assertion can be defined with the global `$logger` object. The structure is as follows:
 
 ```` 
     $logger->test(
