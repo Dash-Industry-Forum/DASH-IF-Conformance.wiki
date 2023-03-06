@@ -21,6 +21,7 @@ Possible options are:
 * `--latest_xsd`: Use the latest xsd files for verification
 * `-S`, `--silent`: Do not output JSON to stdout
 * `-A`, `--autodetect`: Automatically detect profiles
+* `--disable_detailed_segment_output`: Disables the detailed segment validation output to reduce the size of the final JSON
 
 
 The results are provided as a JSON output that looks the following:
