@@ -21,6 +21,8 @@ The list of available query parameters/modules corresponds to what is available 
 * `latest_xsd=1`: Use the latest xsd files for verification
 * `silent=1`: Do not output JSON to stdout
 * `autodetect=1`: Automatically detect profiles
+* `disable_detailed_segment_output=1`: Disables the detailed segment validation output to reduce the size of the final JSON
+
 
 The results are provided as a JSON output that looks the following:
 ````json
