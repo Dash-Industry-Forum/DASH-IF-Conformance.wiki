@@ -4,7 +4,7 @@ With version 2.0.0 of the DASH-IF Conformance Tool we offer a REST interface. In
 
 For instance, to run `https://dash.akamaized.net/dash264/TestCases/1a/netflix/exMPD_BIP_TC1.mpd` and enable the DASH-IF IOP module run:
 
-* `http://localhost/DASH-IF-Conformance/Utils/Process_cli.php?url=https://dash.akamaized.net/dash264/TestCases/1a/netflix/exMPD_BIP_TC1.mpd?iop=1`
+* `http://localhost/Utils/Process_cli.php?url=https://dash.akamaized.net/dash264/TestCases/1a/netflix/exMPD_BIP_TC1.mpd?iop=1`
 
 The list of available query parameters/modules corresponds to what is available in the command line interface:
 
