@@ -1,6 +1,6 @@
 With version 2.0.0 of the DASH-IF Conformance Tool we offer a REST interface. Internally, the REST interface uses the Command Line Interface documented [here](https://github.com/Dash-Industry-Forum/DASH-IF-Conformance/wiki/Command-Line-Interface). The basic syntax is as depicted below:
 
-* `http://localhost/DASH-IF-Conformance/Utils/Process_cli.php?url=[insert MPD url here]?[add modules as query parameters]`
+* `http://localhost/Utils/Process_cli.php?url=[insert MPD url here]?[add modules as query parameters]`
 
 For instance, to run `https://dash.akamaized.net/dash264/TestCases/1a/netflix/exMPD_BIP_TC1.mpd` and enable the DASH-IF IOP module run:
 
