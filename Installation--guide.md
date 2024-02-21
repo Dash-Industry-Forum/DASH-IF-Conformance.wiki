@@ -162,3 +162,14 @@ Navigate to http://localhost/Conformance-Frontend/
 ```
 export DOCKER_DEFAULT_PLATFORM=linux/amd64
 ```  
+
+# Hosted installation on AWS/Linode
+The deployment of the latest `staging` and `stable` version of the Conformance Validator is typically performed by Github actions. In the rare case of a machine reboot or in case the Github actions failed follow the following steps:
+
+1. Log in on the machine via ssh
+2. Navigate to the local installation: cd `DASH-IF-Conformance/`
+3. Pull the latest changes: `git pull`
+4. Use `./build.sh` to locally build your docker image with all dependencies. 
+5. Start the Docker container: `sudo docker run -d --name jccp-main -p 8000:80 dash-if-conformance`
+
+The proxy on the server instance internally uses port `8000` for http://conformance.dashif.org/ and port `8001` for https://staging.conformance.dashif.org/. Repeat the steps above to start the Docker container for the staging environment simply pulling the `development` branch in step 2 and using the following command to start the Docker container: `sudo docker run -d --name jccp-staging -p 8001:80 dash-if-conformance` 
