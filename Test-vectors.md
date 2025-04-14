@@ -4,3 +4,4 @@
 
 #### CTA-WAVE
 * https://cta-wave.github.io/Test-Content/
+* https://cta-wave.github.io/Test-Content/database.json
