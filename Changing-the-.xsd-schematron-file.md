@@ -24,3 +24,25 @@ if ($dvbEnabled) {
 It is also possible to enable the `useLatestXsd` flag via the REST interface or the CLI. In this case, the validator uses the following URL: `https://raw.githubusercontent.com/MPEGGroup/DASHSchema/5th-Ed/DASH-MPD.xsd`
 
 By changing the logic in `Utils/impl/MPDHandler/findOrDownloadSchema.php` the existing logic can be overwritten and adjusted.
+
+
+
+### Running the Schematron separately:
+
+As per PR 722, the instructions to run the schematron as a standalone system are:
+
+[create_val_schema.sh](https://github.com/Dash-Industry-Forum/DASH-IF-Conformance/blob/development/DASH/mpdvalidator/schematron/create_val_schema.sh) contains command lines to convert schematron code into XSLT, a three step process involving XSLT transforms to create an XSLT transform `val_schema.xsl` out of the input `schematron.sch`:
+
+```
+java -jar ../saxon9he.jar -versionmsg:off -s:schematron.sch -o:tmp/new_schema1.sch -xsl:schematron/iso_dsdl_include.xsl
+java -jar ../saxon9he.jar -versionmsg:off -s:tmp/new_schema1.sch -o:tmp/new_schema2.sch -xsl:schematron/iso_abstract_expand.xsl
+java -jar ../saxon9he.jar -versionmsg:off -s:tmp/new_schema2.sch -o:output/val_schema.xsl -xsl:schematron/iso_svrl_for_xslt2.xsl
+```
+
+Then, [run_samples.sh](https://github.com/Dash-Industry-Forum/DASH-IF-Conformance/blob/development/DASH/mpdvalidator/schematron/run_samples.sh) shows how to run the XSLT transform on a file:
+
+```
+java -jar ../saxon9he.jar -versionmsg:off -s:manifest-to-test.mpd -o:results.xml -xsl:output/val_schema.xsl
+```
+
+Another option is if you have access to OxygenXML which has schematron support built-in.
