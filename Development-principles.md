@@ -22,7 +22,7 @@ Once the _development_ branch has acquired enough features and bugfixes for a re
 The release candidate always includes a version number and is created in the following way:
 
 ````
-git checkout develop
+git checkout development
 git checkout -b RC-1.2.0
 ````
 
@@ -68,16 +68,22 @@ We have several Github actions in place to handle various tasks of our CI/CD cha
 Once the `development`branch or the `master` branch are updated, a new version of the DASH-IF Conformance Software is automatically deployed on our server. We are using different URLs to map to the different branches of the Conformance Software:
 
 * https://conformance.dashif.org/  
-  * currently hosts the non-refactored version of the Conformance Software. Once we reached a stable version with the new code this URL will reflect the latest stable version released on Github
-* https://beta.conformance.dashif.org/  
-  * new, refactored version of the installation automatically deployed/updated once the `master` branch is updated
+  * The latest official release of the application.
 * https://staging.conformance.dashif.org/  
-  * new, refactored version of the installation automatically deployed/updated once the `development` branch is updated
+  * The state of the current 'development' branch. May contain bugfixes, features and progress that is not yet featured in a full release.
 
 The scripts that trigger the deployment can be found in the `.github/workflows` folder of the project
 
 ### Linting
-Changes to the `development` branch are automatically validated in terms of the code quality. The corresponding linting workflow can be found in `.github/workflows`
+Changes to the `development` branch are automatically validated in terms of the code quality. This includes both static analysis of the code with [PHPStan](https://phpstan.org/) and linting with [PHP CodeSniffer](https://github.com/PHPCSStandards/PHP_CodeSniffer/).
+
+These tools are installed by compsoer along with the depencies (see Installation Instructions), and can be run locally using:
+
+- PHPStan: `./vendor/bin/phpstan analyse` 
+  - **Note** This may need the extra `--memory-limit` option to increase available memory for analysis.
+- PHPCodeSniffer: `./vendor/bin/phpcs ./app`
+  - Some issues can be fixed by using the `phpcbf` counterpart: `./vendor/bin/phpcbf ./app`
+
 
 ### API documentation
 Changes to the `development`branch trigger a workflow to update the Doxygen documentation. Internally, the Doxygen workflow pushes the latest changes of the documentation to the `gh-pages` branch of the project. Github uses the files located in this branch as the input for the hosted version of the documentation that can be found at http://dashif.org/DASH-IF-Conformance/.
