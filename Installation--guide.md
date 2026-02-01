@@ -116,7 +116,7 @@ Navigate to http://localhost/DASH-IF-Conformance/
 ## Build Docker image
 
 1. Navigate to the root folder of the DASH-IF-Conformance project
-2. Use `./build.sh` to locally build your docker image with all dependencies. 
+2. Use `docker build --build-arg SHORT_SHA=$(git rev-parse HEAD) -t dash-if-conformance:latest -t dash-if-conformance:$(git rev-parse --short HEAD) .` to locally build your docker image with all dependencies. 
 
 ## Run Docker container
 Create and run container, e.g.: `docker run -d --name dc-tester -p 80:80 dash-if-conformance`.
