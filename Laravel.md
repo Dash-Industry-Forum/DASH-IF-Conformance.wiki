@@ -8,10 +8,46 @@ git clone https://github.com/Dash-Industry-Forum/DASH-IF-Conformance
 git checkout laravel-beta
 ```
 
+## Using Docker
+
+ 
+# Build the image
+```docker build --build-arg SHORT_SHA=$(git rev-parse HEAD) -t dash-if-conformance:latest -t dash-if-conformance:$(git rev-parse --short HEAD) .```
+
+### Build the  image
+
+1. Navigate to the root folder of the DASH-IF-Conformance project
+2. Use `docker build --build-arg SHORT_SHA=$(git rev-parse HEAD) -t dash-if-conformance:latest -t dash-if-conformance:$(git rev-parse --short HEAD) .` to locally build your docker image with all dependencies. 
+
+
+### Set-up the local directory (needed once)
+
+```
+#Create the .env file 
+cp env_production.example .env
+
+# Adding the php secret to the .env
+php artisan key:generate --force
+# If php not available on the host, create the secret using openssl
+# sed -i "s|^APP_KEY=.*|APP_KEY=base64:$(openssl rand -base64 32)|" .env
+```
+
+### Run the image
+Create and run container, e.g.: `docker run -d --name dc-tester -p 80:80 dash-if-conformance`.
+
+* `-d` : detach mode: Containers started in detached mode exit when the root process used to run the container exit
+* `--name dc-tester` : Identifier of the container set to "dc-tester"
+* `-p 80:80` : Public container port 80 at host port 80
+
+### Run Docker container for development
+In order to have code changes on the local host reflect into the container, use a volume mount to make the code available in the container. This way it is not needed to rebuild a new docker image everytime you would change code.
+
+From you repository root run e.g.: ``docker run -d --name dc-tester -p 80:80 -v `pwd`:/var/www/html dash-if-conformance``.
+
 ## Dependencies
 
 * PHP 8.3 or above
-* OpenJDK21 (might work with different versions)
+ OpenJDK21 (might work with different versions)
 * NodeJS 18.x or above
 * [GPAC](https://gpac.io/) (specifically the `MP4Box` executable)
     * Support for the ISOSegmentValidator will be backported in a future version
