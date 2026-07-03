@@ -5,7 +5,6 @@ The Laravel rework of the DASH-IF Conformance tools can be installed on any mode
 ## Clone repository 
 ```
 git clone https://github.com/Dash-Industry-Forum/DASH-IF-Conformance
-git checkout laravel-beta
 ```
 
 ## Using Docker
