@@ -1,2 +1,2 @@
-This page has moved [[Laravel]].
+This page has moved to [[Laravel]].
 
